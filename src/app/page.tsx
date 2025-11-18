@@ -11,7 +11,7 @@ export default function Home() {
   return (
     <WolverineEasterEgg>
       <div className="flex min-h-screen flex-col bg-background">
-        <header className="sticky top-0 z-50 w-full border-b border-black bg-background/80 backdrop-blur">
+        <header className="sticky top-0 z-50 w-full border-b border-primary/20 bg-background/80 backdrop-blur">
           <div className="container flex h-16 items-center justify-between">
             <a href="#" className="font-headline text-2xl font-bold text-primary">
               MERC'S PORTFOLIO
@@ -33,7 +33,7 @@ export default function Home() {
           <Hire />
         </main>
         
-        <footer className="w-full border-t-2 border-black bg-secondary">
+        <footer className="w-full border-t-2 border-primary bg-secondary">
           <div className="container flex flex-col items-center justify-between gap-4 py-8 md:flex-row">
             <div className="text-center md:text-left">
               <p className="font-headline text-lg font-bold">Merc's Portfolio</p>

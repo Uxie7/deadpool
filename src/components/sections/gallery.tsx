@@ -24,12 +24,12 @@ export function Gallery() {
     <section id="gallery" className="w-full bg-background py-16 md:py-24">
       <div className="container">
         <div className="mb-12 text-center">
-          <h2 className="font-headline text-5xl font-bold">Art Gallery (Deadpool Style)</h2>
+          <h2 className="font-headline text-5xl font-bold text-primary">Art Gallery (Deadpool Style)</h2>
           <p className="mx-auto mt-4 max-w-2xl text-lg text-muted-foreground">Feast your eyes on this masterpiece collection. It's all me, baby.</p>
         </div>
 
         <Tabs defaultValue="classic" className="w-full">
-          <TabsList className="grid w-full grid-cols-2 border-2 border-black bg-white p-1 shadow-md md:grid-cols-4">
+          <TabsList className="grid w-full grid-cols-2 border-2 border-primary/50 bg-background/50 p-1 shadow-md md:grid-cols-4">
             {galleryCategories.map((cat) => (
               <TabsTrigger key={cat.id} value={cat.id} className="font-headline data-[state=active]:bg-primary data-[state=active]:text-primary-foreground data-[state=active]:shadow-inner">
                 {cat.name}
@@ -43,7 +43,7 @@ export function Gallery() {
               <TabsContent key={cat.id} value={cat.id}>
                 <div className="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
                   {images.map((image, index) => (
-                    <div key={image.id} className="group relative overflow-hidden rounded-lg border-2 border-black shadow-[4px_4px_0px_rgba(0,0,0,1)]">
+                    <div key={image.id} className="group relative overflow-hidden rounded-lg border-2 border-primary/50 shadow-[4px_4px_0px_hsl(var(--primary))]">
                       <Image
                         src={image.imageUrl}
                         alt={image.description}
@@ -54,9 +54,9 @@ export function Gallery() {
                       />
                       <div className="absolute inset-0 bg-black/40 opacity-0 transition-opacity group-hover:opacity-100" />
                       <div className="absolute bottom-4 left-4 -translate-y-full opacity-0 transition-all duration-300 group-hover:translate-y-0 group-hover:opacity-100">
-                         <div className="relative rounded-md bg-white p-2 text-sm text-black shadow-lg">
+                         <div className="relative rounded-md bg-primary p-2 text-sm text-primary-foreground shadow-lg">
                            <p className="font-headline font-bold">{hoverComments[index % hoverComments.length]}</p>
-                           <div className="absolute -bottom-2 left-3 h-0 w-0 border-x-4 border-t-4 border-x-transparent border-t-white" />
+                           <div className="absolute -bottom-2 left-3 h-0 w-0 border-x-4 border-t-4 border-x-transparent border-t-primary" />
                          </div>
                       </div>
                     </div>

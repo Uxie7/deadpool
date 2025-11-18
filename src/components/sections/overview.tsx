@@ -26,10 +26,10 @@ const StatBar = ({ name, value, comment }: { name: string, value: number, commen
       <TooltipTrigger className="w-full text-left">
         <div className="mb-4">
           <p className="mb-2 font-headline font-semibold">{name}</p>
-          <Progress value={value} className="h-6 border-2 border-black" />
+          <Progress value={value} className="h-6 border-2 border-primary/50" />
         </div>
       </TooltipTrigger>
-      <TooltipContent className="border-black bg-white text-black shadow-lg">
+      <TooltipContent className="border-black bg-primary text-primary-foreground shadow-lg">
         <p>{comment}</p>
       </TooltipContent>
     </Tooltip>
@@ -42,7 +42,7 @@ export function Overview() {
       <div className="container grid grid-cols-1 gap-12 md:grid-cols-2">
         <div className="flex flex-col gap-8">
           {identityInfo.map((item) => (
-            <Card key={item.label} className="border-2 border-black bg-white shadow-[8px_8px_0px_rgba(0,0,0,1)]">
+            <Card key={item.label} className="border-2 border-primary/20 bg-background/50 shadow-[8px_8px_0px_hsl(var(--primary))]">
               <CardHeader>
                 <CardTitle className="font-headline text-primary">{item.label}</CardTitle>
               </CardHeader>
@@ -53,8 +53,8 @@ export function Overview() {
           ))}
         </div>
 
-        <div className="rounded-lg border-2 border-black bg-white p-8 shadow-[8px_8px_0px_#E53935]">
-          <h2 className="mb-8 font-headline text-4xl font-bold">Stats</h2>
+        <div className="rounded-lg border-2 border-primary/20 bg-background/50 p-8 shadow-[8px_8px_0px_hsl(var(--primary))]">
+          <h2 className="mb-8 font-headline text-4xl font-bold text-primary">Stats</h2>
           {stats.map(stat => <StatBar key={stat.name} {...stat} />)}
           <p className="mt-4 text-center text-sm text-muted-foreground">Hover over the stats for my expert analysis.</p>
         </div>

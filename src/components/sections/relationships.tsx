@@ -19,7 +19,7 @@ export function Relationships() {
     <section id="relationships" className="w-full bg-secondary py-16 md:py-24">
       <div className="container">
         <div className="mb-12 text-center">
-          <h2 className="font-headline text-5xl font-bold">Relationship Map (But Snarky)</h2>
+          <h2 className="font-headline text-5xl font-bold text-primary">Relationship Map (But Snarky)</h2>
           <p className="mx-auto mt-4 max-w-2xl text-lg text-muted-foreground">My social circle. It's... complicated. Hover to see my totally unbiased opinions.</p>
         </div>
 
@@ -37,7 +37,7 @@ export function Relationships() {
           {/* Relationship Lines */}
           {relationships.map((rel) => (
              <div key={rel.name} className={`absolute ${rel.position} z-0 flex items-center justify-center`}>
-                <div className="absolute left-1/2 top-1/2 h-[2px] w-[150px] origin-left -translate-y-1/2 rotate-0 bg-black/50 [transform:var(--tw-transform)] md:w-[200px]" style={{ transform: `rotate(${Math.atan2(50 - parseFloat(rel.position.split(' ')[0].split('/')[0].replace('top-',''))*100, 50 - parseFloat(rel.position.split(' ')[1].split('/')[0].replace('left-',''))*100) * 180 / Math.PI + 180}deg)`}}></div>
+                <div className="absolute left-1/2 top-1/2 h-[2px] w-[150px] origin-left -translate-y-1/2 rotate-0 bg-primary/50 [transform:var(--tw-transform)] md:w-[200px]" style={{ transform: `rotate(${Math.atan2(50 - parseFloat(rel.position.split(' ')[0].split('/')[0].replace('top-',''))*100, 50 - parseFloat(rel.position.split(' ')[1].split('/')[0].replace('left-',''))*100) * 180 / Math.PI + 180}deg)`}}></div>
             </div>
           ))}
 
@@ -49,7 +49,7 @@ export function Relationships() {
                 <Tooltip key={rel.name}>
                   <TooltipTrigger asChild>
                     <div className={`absolute ${rel.position} z-20`}>
-                      <Avatar className="h-20 w-20 cursor-pointer border-4 border-black transition-transform hover:scale-110 md:h-24 md:w-24">
+                      <Avatar className="h-20 w-20 cursor-pointer border-4 border-primary/50 transition-transform hover:scale-110 md:h-24 md:w-24">
                         {charImage && <AvatarImage src={charImage.imageUrl} alt={rel.name} data-ai-hint={charImage.imageHint} />}
                         <AvatarFallback>{rel.name.substring(0, 2)}</AvatarFallback>
                       </Avatar>

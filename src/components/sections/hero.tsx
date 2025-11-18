@@ -65,18 +65,18 @@ export function Hero() {
           data-ai-hint={heroImage.imageHint}
         />
       )}
-      <div className="absolute inset-0 bg-black/50" />
+      <div className="absolute inset-0 bg-black/60" />
       <div className="container relative z-10 flex h-full flex-col items-center justify-center text-center text-white">
         
         {/* Speech Bubble */}
         <div className="absolute top-[20%] left-[calc(50%+150px)] animate-bubble-pop">
-          <div className="relative rounded-lg bg-white p-4 text-black shadow-lg">
+          <div className="relative rounded-lg bg-primary p-4 text-primary-foreground shadow-lg">
             <p className="font-headline font-bold">{isClient ? currentComment : '...'}</p>
-            <div className="absolute -bottom-2 left-4 h-0 w-0 border-x-8 border-t-8 border-x-transparent border-t-white" />
+            <div className="absolute -bottom-2 left-4 h-0 w-0 border-x-8 border-t-8 border-x-transparent border-t-primary" />
           </div>
         </div>
         
-        <h1 className="font-headline text-5xl font-bold drop-shadow-lg md:text-7xl lg:text-8xl">
+        <h1 className="font-headline text-5xl font-bold drop-shadow-[0_2px_2px_hsl(var(--primary))] md:text-7xl lg:text-8xl">
           Welcome to My Totally Professional Portfolio
         </h1>
         <p className="mt-4 max-w-2xl text-lg drop-shadow-md md:text-xl">
