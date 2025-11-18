@@ -1,3 +1,130 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-pose",
+      "description": "Deadpool in a dramatic, stylish pose.",
+      "imageUrl": "https://images.unsplash.com/photo-1598898271963-dff186f36949?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkcmFtYXRpYyUyMHBvc2V8ZW58MHx8fHwxNzYzMzc5NDQ4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dramatic pose"
+    },
+    {
+      "id": "classic-1",
+      "description": "Deadpool in his classic red suit.",
+      "imageUrl": "https://images.unsplash.com/photo-1666636744990-607ab1fbda31?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxyZWQlMjBzdWl0fGVufDB8fHx8MTc2MzQ2Mjg5NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "red suit"
+    },
+    {
+      "id": "classic-2",
+      "description": "Deadpool in action with his katanas.",
+      "imageUrl": "https://images.unsplash.com/photo-1623171916712-4f3ec1d37c02?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxhY3Rpb24lMjBwb3NlfGVufDB8fHx8MTc2MzQ2Mjg5NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "action pose"
+    },
+    {
+      "id": "classic-3",
+      "description": "Close-up of Deadpool's mask.",
+      "imageUrl": "https://images.unsplash.com/photo-1699740549075-0a25d76823ac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxtYXNrJTIwY2xvc2V1cHxlbnwwfHx8fDE3NjM0NjI4OTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mask closeup"
+    },
+    {
+      "id": "xforce-1",
+      "description": "Deadpool in his grey X-Force suit.",
+      "imageUrl": "https://images.unsplash.com/photo-1557165571-d78166a85dbc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxncmV5JTIwc3VpdHxlbnwwfHx8fDE3NjM0NjI4OTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "grey suit"
+    },
+    {
+      "id": "xforce-2",
+      "description": "X-Force Deadpool in a stealthy pose.",
+      "imageUrl": "https://images.unsplash.com/photo-1725591783170-2cb5566dded3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzdGVhbHRoJTIwcG9zZXxlbnwwfHx8fDE3NjM0NjI4OTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "stealth pose"
+    },
+    {
+      "id": "xforce-3",
+      "description": "X-Force team shot featuring Deadpool.",
+      "imageUrl": "https://images.unsplash.com/photo-1760174053338-4def27153cb7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx0ZWFtJTIwc2hvdHxlbnwwfHx8fDE3NjM0NjI4OTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "team shot"
+    },
+    {
+      "id": "movie-1",
+      "description": "Scene from the Deadpool movie.",
+      "imageUrl": "https://images.unsplash.com/photo-1635058157301-b69bb0b08c83?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtb3ZpZSUyMHNjZW5lfGVufDB8fHx8MTc2MzQ2Mjg5NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "movie scene"
+    },
+    {
+      "id": "movie-2",
+      "description": "Promotional poster for the movie.",
+      "imageUrl": "https://images.unsplash.com/photo-1626814026160-2237a95fc5a0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtb3ZpZSUyMHBvc3RlcnxlbnwwfHx8fDE3NjMzNzMyNDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "movie poster"
+    },
+    {
+      "id": "movie-3",
+      "description": "Deadpool in a funny movie moment.",
+      "imageUrl": "https://images.unsplash.com/photo-1577377215491-f884ecc66f7a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxmdW5ueSUyMHNjZW5lfGVufDB8fHx8MTc2MzQzNDY5OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "funny scene"
+    },
+    {
+      "id": "meme-1",
+      "description": "Deadpool riding a unicorn.",
+      "imageUrl": "https://images.unsplash.com/photo-1623973792500-d2fa0aad9723?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx1bmljb3JuJTIwcmlkZXxlbnwwfHx8fDE3NjM0NjI4OTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "unicorn ride"
+    },
+    {
+      "id": "meme-2",
+      "description": "Deadpool with chimichangas.",
+      "imageUrl": "https://picsum.photos/seed/meme2/800/600",
+      "imageHint": "eating chimichangas"
+    },
+    {
+      "id": "meme-3",
+      "description": "Deadpool breaking the fourth wall meme.",
+      "imageUrl": "https://images.unsplash.com/photo-1602426543279-86b6b905ff39?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxmb3VydGglMjB3YWxsfGVufDB8fHx8MTc2MzQ2Mjg5NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fourth wall"
+    },
+    {
+      "id": "deadpool-avatar",
+      "description": "Avatar for Deadpool.",
+      "imageUrl": "https://images.unsplash.com/photo-1746987443790-79b01cd6a83f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxyZWQlMjBtYXNrfGVufDB8fHx8MTc2MzQ2Mjg5NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "red mask"
+    },
+    {
+      "id": "wolverine-avatar",
+      "description": "Avatar for Wolverine.",
+      "imageUrl": "https://images.unsplash.com/photo-1584482941492-0ee5ec49c5c2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx5ZWxsb3clMjBtYXNrfGVufDB8fHx8MTc2MzQ2Mjg5NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "yellow mask"
+    },
+    {
+      "id": "spiderman-avatar",
+      "description": "Avatar for Spiderman.",
+      "imageUrl": "https://images.unsplash.com/photo-1679488130633-f0b2314a4112?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c3BpZGVyJTIwc3VpdHxlbnwwfHx8fDE3NjM0NjI4OTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "spider suit"
+    },
+    {
+      "id": "cable-avatar",
+      "description": "Avatar for Cable.",
+      "imageUrl": "https://images.unsplash.com/photo-1653336250885-ceeb4c09c55d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjeWJvcmclMjBleWV8ZW58MHx8fHwxNzYzNDYyODk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cyborg eye"
+    },
+    {
+      "id": "vanessa-avatar",
+      "description": "Avatar for Vanessa.",
+      "imageUrl": "https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx3b21hbiUyMHBvcnRyYWl0fGVufDB8fHx8MTc2MzQ0NDY2Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "colossus-avatar",
+      "description": "Avatar for Colossus.",
+      "imageUrl": "https://images.unsplash.com/photo-1562895367-8f6d066442d1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtZXRhbCUyMG1hbnxlbnwwfHx8fDE3NjM0NjI4OTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "metal man"
+    },
+    {
+      "id": "reaction-gif",
+      "description": "Deadpool reaction GIF.",
+      "imageUrl": "https://images.unsplash.com/photo-1758273706146-64028f94e467?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c3VycHJpc2VkJTIwcmVhY3Rpb258ZW58MHx8fHwxNzYzNDYyODk0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "surprised reaction"
+    },
+    {
+      "id": "explosion-gif",
+      "description": "Explosion GIF for easter egg.",
+      "imageUrl": "https://images.unsplash.com/photo-1543307696-cf9578cbc187?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxleHBsb3Npb24lMjBjYXJ0b29ufGVufDB8fHx8MTc2MzQ2Mjg5NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "explosion cartoon"
+    }
+  ]
 }
