@@ -24,12 +24,20 @@ const StatBar = ({ name, value, comment }: { name: string, value: number, commen
   <TooltipProvider>
     <Tooltip>
       <TooltipTrigger className="w-full text-left">
-        <div className="mb-4">
-          <p className="mb-2 font-headline font-semibold">{name}</p>
-          <Progress value={value} className="h-6 border-2 border-primary/50" />
+        <div className="mb-6">
+          <div className="flex justify-between items-center mb-2">
+            <p className="font-headline font-bold text-sm uppercase tracking-widest text-white">{name}</p>
+            <span className="text-primary font-bold text-xs">{value}%</span>
+          </div>
+          <div className="h-3 w-full bg-white/5 rounded-full overflow-hidden border border-white/10">
+            <div 
+              className="h-full bg-primary shadow-[0_0_10px_rgba(239,68,68,0.5)] transition-all duration-1000" 
+              style={{ width: `${value}%` }}
+            />
+          </div>
         </div>
       </TooltipTrigger>
-      <TooltipContent className="border-black bg-primary text-primary-foreground shadow-lg">
+      <TooltipContent className="bg-primary text-white font-bold border-none shadow-xl">
         <p>{comment}</p>
       </TooltipContent>
     </Tooltip>
@@ -38,25 +46,26 @@ const StatBar = ({ name, value, comment }: { name: string, value: number, commen
 
 export function Overview() {
   return (
-    <section id="overview" className="w-full bg-secondary py-16 md:py-24">
-      <div className="container grid grid-cols-1 gap-12 md:grid-cols-2">
-        <div className="flex flex-col gap-8">
+    <section id="overview" className="w-full bg-black py-24 md:py-32">
+      <div className="container grid grid-cols-1 gap-16 md:grid-cols-2">
+        <div className="space-y-6">
+          <h2 className="font-headline text-4xl font-black mb-8 shiny-text uppercase italic">Identity</h2>
           {identityInfo.map((item) => (
-            <Card key={item.label} className="border-2 border-primary/20 bg-background/50 shadow-[8px_8px_0px_hsl(var(--primary))]">
-              <CardHeader>
-                <CardTitle className="font-headline text-primary">{item.label}</CardTitle>
-              </CardHeader>
-              <CardContent>
-                <p className="font-body text-lg">{item.value}</p>
-              </CardContent>
-            </Card>
+            <div key={item.label} className="glossy-panel rounded-xl p-6 transition-transform hover:translate-x-2">
+              <h3 className="font-headline text-xs font-bold text-primary uppercase tracking-[0.2em] mb-2">{item.label}</h3>
+              <p className="font-body text-lg text-white font-medium">{item.value}</p>
+            </div>
           ))}
         </div>
 
-        <div className="rounded-lg border-2 border-primary/20 bg-background/50 p-8 shadow-[8px_8px_0px_hsl(var(--primary))]">
-          <h2 className="mb-8 font-headline text-4xl font-bold text-primary">Stats</h2>
-          {stats.map(stat => <StatBar key={stat.name} {...stat} />)}
-          <p className="mt-4 text-center text-sm text-muted-foreground">Hover over the stats for my expert analysis.</p>
+        <div className="glossy-panel rounded-2xl p-8 md:p-12">
+          <h2 className="mb-12 font-headline text-4xl font-black shiny-text uppercase italic text-center">Power Stats</h2>
+          <div className="space-y-2">
+            {stats.map(stat => <StatBar key={stat.name} {...stat} />)}
+          </div>
+          <p className="mt-8 text-center text-[10px] uppercase tracking-[0.3em] text-muted-foreground">
+            Hover for professional tactical analysis
+          </p>
         </div>
       </div>
     </section>
