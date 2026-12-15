@@ -1,5 +1,6 @@
-# Firebase Studio
+# Merc's Portfolio
 
-This is a NextJS starter in Firebase Studio.
+Yeah, I built a portfolio. No, nobody asked for it, and yes, I'm still reading the README you're looking at right now.
 
-To get started, take a look at src/app/page.tsx.
+Inside you'll find power stats that are definitely 100% peer-reviewed, suit tabs where I look way too good, opinions on my "friends," and a form for fictional grievances.
+
